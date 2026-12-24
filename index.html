@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Distill: summarise any text</title>
+<meta name="description" content="Paste an article, essay or notes and get a summary, the key phrases and readability scores. TextRank and classic readability formulas, running in your browser.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>Distill</h1>
+  <p>Paste an article, an essay or your notes. Get the summary, the key phrases and how hard it is to read.</p>
+</header>
+<main>
+  <section class="panel">
+    <div class="row">
+      <button id="sample">Load a sample article</button>
+      <label>Summary length <input id="len" type="range" min="1" max="10" value="3"> <span id="lenv">3 sentences</span></label>
+    </div>
+    <textarea id="input" placeholder="Paste text here…" spellcheck="false"></textarea>
+    <p class="muted small" id="counts"></p>
+  </section>
+  <section class="panel">
+    <h2>Summary</h2>
+    <div id="summary" class="summary muted">The summary appears here as you type.</div>
+    <div class="row"><button id="copy" disabled>Copy summary</button></div>
+    <h2>Key phrases</h2>
+    <div id="keys" class="keys"></div>
+    <h2>Readability</h2>
+    <dl id="read" class="read"></dl>
+    <h2>Where the summary comes from</h2>
+    <div id="highlight" class="highlight muted"></div>
+  </section>
+</main>
+<footer>MIT licensed. Your text never leaves this page. <a href="https://github.com/f260516-hub/distill">Source on GitHub</a></footer>
+<script type="module" src="src/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,9 @@
+{
+  "name": "distill",
+  "version": "1.0.0",
+  "description": "Summarise any text, extract its key phrases and measure its readability, with TextRank and classic readability formulas, in the browser",
+  "type": "module",
+  "scripts": { "test": "node --test" },
+  "license": "MIT",
+  "engines": { "node": ">=20" }
+}

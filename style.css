@@ -1,0 +1,19 @@
+:root { --bg:#faf9f7; --panel:#fff; --text:#1c1b19; --muted:#706b63; --accent:#b45309; --mark:#fde68a; }
+@media (prefers-color-scheme: dark) { :root { --bg:#12110f; --panel:#1c1a17; --text:#eeeae3; --muted:#9a948a; --mark:#78350f; } }
+* { box-sizing:border-box; } body { margin:0; font-family:Georgia, 'Iowan Old Style', serif; background:var(--bg); color:var(--text); }
+header { padding:1rem 1.5rem .2rem; font-family:system-ui, sans-serif; } h1 { margin:0; color:var(--accent); } header p { margin:.2rem 0; color:var(--muted); }
+main { display:grid; grid-template-columns:1fr 1fr; gap:1rem; padding:1rem 1.5rem; }
+@media (max-width: 900px) { main { grid-template-columns:1fr; } }
+.panel { background:var(--panel); border-radius:14px; padding:1rem 1.2rem; display:flex; flex-direction:column; gap:.6rem; min-width:0; }
+.row { display:flex; gap:.8rem; align-items:center; flex-wrap:wrap; font-family:system-ui, sans-serif; }
+button { font:inherit; padding:.45rem .9rem; border-radius:8px; border:1px solid #c9c2b766; background:var(--panel); color:var(--text); cursor:pointer; }
+label { display:flex; gap:.4rem; align-items:center; color:var(--muted); }
+textarea { width:100%; min-height:460px; font:inherit; font-size:1rem; line-height:1.55; padding:.8rem; border:1px solid #c9c2b766; border-radius:10px; background:var(--bg); color:var(--text); resize:vertical; }
+h2 { font-family:system-ui, sans-serif; font-size:.95rem; color:var(--muted); margin:.6rem 0 0; text-transform:uppercase; letter-spacing:.06em; }
+.summary p { margin:.3rem 0; line-height:1.6; }
+.keys { display:flex; flex-wrap:wrap; gap:.4rem; font-family:system-ui, sans-serif; }
+.keys span { background:var(--bg); border:1px solid #c9c2b766; border-radius:999px; padding:.15rem .7rem; }
+.read { display:grid; grid-template-columns:1fr auto; gap:.25rem 1rem; margin:0; font-family:system-ui, sans-serif; } .read dd { margin:0; font-variant-numeric:tabular-nums; }
+.highlight { line-height:1.6; max-height:320px; overflow:auto; white-space:pre-wrap; } .highlight mark { background:var(--mark); color:inherit; }
+.muted { color:var(--muted); } .small { font-size:.85rem; font-family:system-ui, sans-serif; }
+footer { text-align:center; color:var(--muted); padding:1rem; font-size:.85rem; font-family:system-ui, sans-serif; } footer a { color:inherit; }
